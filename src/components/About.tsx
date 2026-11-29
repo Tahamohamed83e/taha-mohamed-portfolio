@@ -1,4 +1,5 @@
 import { site } from '../content/site';
+import { asset } from '../lib/assets';
 import { CoffeeMark } from './CoffeeMark';
 import { Reveal } from './Reveal';
 
@@ -14,7 +15,7 @@ export function About() {
           <div className="relative mt-10 max-w-sm">
             <div className="aspect-[4/5] w-full overflow-hidden bg-paper-deep">
               <img
-                src={site.portrait.src}
+                src={asset(site.portrait.src)}
                 alt={site.portrait.alt}
                 width={640}
                 height={640}

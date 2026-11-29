@@ -4,6 +4,8 @@ An editorial personal website for Taha Mohamed: Computer Science student explori
 
 **Concept:** *Between Code, Soil, and Stories.* The site treats code, land, language, photography, and coffee as one curiosity-driven identity rather than a list of hobbies.
 
+**Live site:** https://tahamohamed83e.github.io/taha-mohamed-portfolio/
+
 ---
 
 ## What is inside
@@ -193,13 +195,27 @@ Edit `site.spanish` in `src/content/site.ts`. Keep the learner framing: the copy
 
 ---
 
+## Deployment
+
+The public site is served from GitHub Pages at **https://tahamohamed83e.github.io/taha-mohamed-portfolio/** using the `gh-pages` branch. Source code stays on `main`.
+
+To publish changes:
+
+```bash
+GITHUB_PAGES=true npm run build   # Windows CMD: set GITHUB_PAGES=true && npm run build
+```
+
+Then replace the contents of the `gh-pages` branch with the generated `dist/` folder and push. The `GITHUB_PAGES` flag makes Vite use `/taha-mohamed-portfolio/` as the base path so photos, fonts, and the portrait load correctly on Pages.
+
+---
+
 ## Known caveats / items needing owner review
 
 1. **LinkedIn:** the requested profile URL returns HTTP 999 to automated public access. Search indexing surfaced a likely *different* person (a network engineer in Cairo with a Zagazig degree). No information from that profile was used on the site. Please confirm which profile should be linked.
 2. **Photograph subjects:** the available tooling could measure color, light, contrast, and composition statistics but could not visually identify subjects. Captions and categories describe **tone**, not claimed subject matter. A human pass is recommended before adding subject-specific captions.
 3. **`20230425_181130.jpg`:** this is an unhydrated OneDrive placeholder, currently unreadable. It is reported by `npm run photos` and excluded from the gallery. Hydrate it via OneDrive ("Always keep on this device"), then re-run the script.
 4. **No email:** none is displayed because none was verified/approved. Add one to `site.email` when ready.
-5. **Deployment:** nothing has been published or pushed. Build and preview are local only.
+5. **Deployment:** the site is public on GitHub Pages; publishing is done by updating the `gh-pages` branch. No hosting account outside GitHub is involved.
 
 ---
 

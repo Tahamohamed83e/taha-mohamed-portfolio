@@ -1,3 +1,4 @@
+import { asset } from '../lib/assets';
 import manifest from './photoManifest.json';
 import { site } from './site';
 
@@ -24,6 +25,8 @@ export const photos: Photo[] = manifest.photos.map((photo) => {
   const note = notes[photo.id] ?? {};
   return {
     ...photo,
+    full: asset(photo.full),
+    thumb: asset(photo.thumb),
     orientation: photo.orientation as Photo['orientation'],
     ...note,
     alt:

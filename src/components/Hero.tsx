@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { heroPhotos } from '../content/photos';
+import { asset } from '../lib/assets';
 import { site } from '../content/site';
 import { CoffeeMark } from './CoffeeMark';
 import { PhotoImage } from './PhotoImage';
@@ -22,7 +23,7 @@ export function Hero() {
             <div className="flex items-center gap-3">
               <a href="#about" className="shrink-0 rounded-full border border-forest/20 p-0.5 transition-colors hover:border-clay" aria-label="About Taha Mohamed">
                 <img
-                  src={site.portrait.src}
+                  src={asset(site.portrait.src)}
                   alt={site.portrait.alt}
                   width={48}
                   height={48}
