@@ -223,7 +223,9 @@ Then replace the contents of the `gh-pages` branch with the generated `dist/` fo
 
 - `npm run build` — passes (TypeScript + Vite)
 - Lighthouse on the production preview — Accessibility 100, Best Practices 100, SEO 100, no failures
+- Lighthouse on the live GitHub Pages URL — Accessibility 100, Best Practices 100, SEO 100, no failures
 - Browser console — no errors
+- All 27 images load on the live site; portrait, gallery photos, fonts, and favicon return HTTP 200
 - Layout checks at 390px, 768px, 1024px, 1440px — no horizontal overflow; single-column mobile, two-column tablet gallery, three-column desktop gallery; mobile menu works
 - All 26 rendered images loaded successfully when scrolled through the page
 - Gallery filters, lightbox open/next/previous/close, anchor navigation, expandable case studies, and external links verified
