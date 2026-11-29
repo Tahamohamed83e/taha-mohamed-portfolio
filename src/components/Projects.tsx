@@ -26,15 +26,15 @@ function CaseStudy({ project, light = false }: { project: Project; light?: boole
       </summary>
       <div className={`mt-6 space-y-6 text-sm leading-relaxed ${light ? 'text-paper/70' : 'text-ink-soft'}`}>
         <div>
-          <p className={`eyebrow ${light ? 'text-paper/45' : ''}`}>Problem</p>
+          <p className={`eyebrow ${light ? 'text-paper/60' : ''}`}>Problem</p>
           <p className="mt-2">{project.problem}</p>
         </div>
         <div>
-          <p className={`eyebrow ${light ? 'text-paper/45' : ''}`}>Approach</p>
+          <p className={`eyebrow ${light ? 'text-paper/60' : ''}`}>Approach</p>
           <p className="mt-2">{project.solution}</p>
         </div>
         <div>
-          <p className={`eyebrow ${light ? 'text-paper/45' : ''}`}>Technical notes</p>
+          <p className={`eyebrow ${light ? 'text-paper/60' : ''}`}>Technical notes</p>
           <ul className="mt-3 space-y-2">
             {project.highlights.map((highlight) => (
               <li key={highlight} className="flex gap-3">
@@ -45,7 +45,7 @@ function CaseStudy({ project, light = false }: { project: Project; light?: boole
           </ul>
         </div>
         <div>
-          <p className={`eyebrow ${light ? 'text-paper/45' : ''}`}>What I learned</p>
+          <p className={`eyebrow ${light ? 'text-paper/60' : ''}`}>What I learned</p>
           <p className="mt-2">{project.learned}</p>
         </div>
         {project.note && <p className={`italic ${light ? 'text-paper/55' : 'text-ink-muted'}`}>{project.note}</p>}
@@ -60,7 +60,7 @@ function FeaturedProject({ project }: { project: Project }) {
       <article className="grid gap-10 bg-forest p-7 text-paper-light sm:p-10 lg:grid-cols-[1fr_1fr] lg:gap-16 lg:p-14">
         <div>
           <div className="flex items-center gap-4">
-            <span className="font-display text-5xl leading-none text-paper/50">{project.number}</span>
+            <span className="font-display text-5xl leading-none text-paper/60">{project.number}</span>
             <span className="h-px w-12 bg-olive" aria-hidden="true" />
             <p className="font-mono text-[0.62rem] uppercase tracking-widestplus text-paper/60">
               {project.category} · {project.year}
@@ -82,7 +82,7 @@ function FeaturedProject({ project }: { project: Project }) {
           </div>
         </div>
         <div className="lg:border-l lg:border-paper/15 lg:pl-14">
-          <p className="font-mono text-[0.62rem] uppercase tracking-widestplus text-paper/50">The idea</p>
+          <p className="font-mono text-[0.62rem] uppercase tracking-widestplus text-paper/60">The idea</p>
           <p className="mt-4 font-display text-2xl italic leading-snug text-paper-light sm:text-3xl">
             “No result is claimed unless a script recorded it.”
           </p>

@@ -8,7 +8,7 @@ export function CoffeeCorner() {
       <div className="container-editorial grid gap-10 py-16 sm:py-24 lg:grid-cols-[0.55fr_1.45fr] lg:items-center lg:gap-16">
         <Reveal className="flex items-center gap-5">
           <CoffeeMark className="h-12 w-12 shrink-0" tone="paper" />
-          <p className="font-mono text-[0.62rem] uppercase leading-relaxed tracking-widestplus text-paper/50">
+          <p className="font-mono text-[0.62rem] uppercase leading-relaxed tracking-widestplus text-paper/60">
             {site.coffee.eyebrow}
           </p>
         </Reveal>

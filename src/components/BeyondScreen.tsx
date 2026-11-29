@@ -74,7 +74,7 @@ export function BeyondScreen() {
                 {site.spanish.vocabulary.map((entry) => (
                   <div key={entry.word} className="flex flex-col">
                     <dt className="font-display text-xl italic text-paper-light">{entry.word}</dt>
-                    <dd className="mt-1 font-mono text-[0.6rem] uppercase tracking-wider text-paper/50">
+                    <dd className="mt-1 font-mono text-[0.6rem] uppercase tracking-wider text-paper/60">
                       {entry.meaning}
                     </dd>
                   </div>

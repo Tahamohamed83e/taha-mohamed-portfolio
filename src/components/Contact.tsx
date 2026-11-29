@@ -28,7 +28,7 @@ export function Contact() {
                 className="group flex h-full items-center justify-between gap-4 py-8 pr-6"
               >
                 <span>
-                  <span className="eyebrow !text-paper/45">Code & projects</span>
+                  <span className="eyebrow !text-paper/60">Code & projects</span>
                   <span className="mt-3 block font-display text-3xl transition-colors group-hover:text-clay sm:text-4xl">
                     GitHub
                   </span>
@@ -46,7 +46,7 @@ export function Contact() {
                 className="group flex h-full items-center justify-between gap-4 py-8"
               >
                 <span>
-                  <span className="eyebrow !text-paper/45">Professional profile</span>
+                  <span className="eyebrow !text-paper/60">Professional profile</span>
                   <span className="mt-3 block font-display text-3xl transition-colors group-hover:text-clay sm:text-4xl">
                     LinkedIn
                   </span>

@@ -107,7 +107,7 @@ export function Lightbox({ photos, index, open, onClose, onNavigate }: LightboxP
             <p className="mx-auto max-w-2xl font-display text-xl italic text-paper/85 sm:text-2xl">
               {photo.caption ?? photo.alt}
             </p>
-            <p className="mt-3 font-mono text-[0.55rem] uppercase tracking-widestplus text-paper/40">
+            <p className="mt-3 font-mono text-[0.55rem] uppercase tracking-widestplus text-paper/60">
               Use ← → to move · Esc to close
             </p>
           </div>
